@@ -4,7 +4,7 @@
 [![docs.rs](https://img.shields.io/docsrs/tauri-plugin-centrifugo?style=for-the-badge)](https://docs.rs/tauri-plugin-centrifugo/)
 [![GitHub issues](https://img.shields.io/badge/github-issues-orange?style=for-the-badge)](https://github.com/s00d/tauri-plugin-centrifugo/issues)
 [![GitHub stars](https://img.shields.io/badge/github-stars-yellow?style=for-the-badge)](https://github.com/s00d/tauri-plugin-centrifugo/stargazers)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # Tauri Plugin Centrifugo
 
@@ -119,4 +119,4 @@ cargo-mutants runs only locally.
 ## License
 
 MIT, see [LICENSE](./LICENSE). If the plugin helps you, you can support it via
-[DonationAlerts](https://www.donationalerts.com/r/s00d88).
+[DonationAlerts](https://dalink.to/s00d88).
