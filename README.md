@@ -119,4 +119,4 @@ cargo-mutants runs only locally.
 ## License
 
 MIT, see [LICENSE](./LICENSE). If the plugin helps you, you can support it via
-[DonationAlerts](https://dalink.to/s00d88).
+[DALink](https://dalink.to/s00d88).
